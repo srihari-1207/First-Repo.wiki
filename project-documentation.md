@@ -4,8 +4,8 @@
 # product title
 student info
 
-#objectives
+# objectives
 to track and store
 
-#features
+# features
 student details
